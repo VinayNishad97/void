@@ -1,0 +1,26 @@
+.wrapper{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+   
+}
+
+.consent-box label,.consent-box input{
+    margin-top:0px; 
+    margin-bottom: 30px;
+}
+
+
+.link{
+    text-decoration: none;
+    color: rgb(77, 149, 211);
+}
+.link:hover{
+   
+    text-decoration: underline;
+
+}
+
+.wrapper button{
+    margin-bottom: 15px;
+}
